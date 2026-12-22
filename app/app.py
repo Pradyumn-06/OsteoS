@@ -1,8 +1,3 @@
-# ============================================================
-# KneeSense NER - SIH26004
-# AI-Assisted Early Screening for Osteoarthritis Risk Markers
-# ============================================================
-
 import streamlit as st
 import cv2
 import mediapipe as mp
